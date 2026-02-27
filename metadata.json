@@ -1,0 +1,5 @@
+{
+  "name": "Remix: Hệ thống Chia Câu hỏi Ngẫu nhiên",
+  "description": "Ứng dụng giúp giáo viên chia đều câu hỏi ngẫu nhiên cho học sinh từ danh sách Excel.",
+  "requestFramePermissions": []
+}
